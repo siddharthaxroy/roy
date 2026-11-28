@@ -93,7 +93,7 @@ alumni:
     role: Aresty Research Assistant (2024-25) and Graduate Researcher (2025)
     bio: 'Research Topic: Automated classification of corrosion failures using convolutional neural networks. Poster presented at Aresty Research Symposium.'
 
-- name: Vinesh Uniyal
+  - name: Vinesh Uniyal
     photo: rutgers-profile.jpg
     field: Computer Science 
     role: Aresty Research Assistant (Summer 2026)

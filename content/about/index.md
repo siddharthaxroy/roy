@@ -8,14 +8,13 @@ Siddhartha Roy is an Assistant Professor of Environmental Sciences and Engineeri
 
 Roy’s research group integrates laboratory experiments, field investigations, analytical method development, epidemiological studies, and computational modeling to assess corrosion and metal leaching in water infrastructure; evaluate treatment technologies; trace contamination sources through isotope fingerprinting; and examine the health and psychosocial impacts of contaminated water. Through partnerships with communities, water utilities, and academic collaborators, his group advances research, engineering solutions, and policies to reduce exposure to lead (Pb), heavy metals, pathogens, and other drinking water contaminants in the United States, West Africa, and South Asia. Roy serves on expert working groups for the World Health Organization (WHO), the U.S. Environmental Protection Agency (EPA), the New Jersey Department of Environmental Protection (NJDEP), and the Rural Water Supply Network (RWSN).
 
-As a PhD student, Roy co-led the Virginia Tech team’s scientific and humanitarian relief efforts with residents of Flint, Michigan, which helped uncover the Flint Water Crisis. These efforts contributed to the declaration of a “Public Health Emergency” by President Obama, secured over $1.3 billion in relief funding, and informed the 2018 Michigan Lead and Copper Rule, the 2021 $1 trillion federal Infrastructure Investment and Jobs Act (H.R. 3684), and the 2024 U.S. EPA Lead and Copper Rule Improvements. His work has been featured in The New York Times, BBC World Service, and the PBS® NOVA documentary Poisoned Water, and his TED Talk, Science in Service to the Public Good, has been viewed more than 1.6 million times worldwide. He prioritizes science storytelling through op-eds, documentaries, and podcasts to advance public understanding of and trust in science.
+As a PhD student, Roy co-led the Virginia Tech team’s scientific and humanitarian relief efforts with residents of Flint, Michigan, which helped uncover the Flint Water Crisis. These efforts contributed to the declaration of a “Public Health Emergency” by President Obama, secured over $1.3 billion in relief funding, and informed the 2018 Michigan Lead and Copper Rule, the 2021 $1 trillion federal Infrastructure Investment and Jobs Act (H.R. 3684), and the 2024 U.S. EPA Lead and Copper Rule Improvements. His work has been featured in The New York Times, BBC World Service, and the PBS® NOVA documentary Poisoned Water, and his TED Talk, Science in Service to the Public Good, has been viewed more than 1.6 million times worldwide. He prioritizes science storytelling through popular essays, documentaries, and podcasts to advance public understanding of and trust in science.
 
-Roy received a PhD in Civil and Environmental Engineering from Virginia Tech under the supervision of Dr. Marc Edwards, where he was named Graduate Student of the Year. His work has received prizes and recognition from organizations including the American Association for the Advancement of Science (AAAS), the American Civil Liberties Union (ACLU), the American Society of Civil Engineers (ASCE), the American Water Works Association (AWWA), the Boston Globe, the International Water Association (IWA), Oak Ridge Associated Universities (ORAU), the Royal Society, Sense About Science, and the Obama Foundation.
+Roy received a PhD in Civil and Environmental Engineering from Virginia Tech under the supervision of Dr. Marc Edwards, where he was named Graduate Student of the Year. His work has received prizes and recognition from organizations including the American Association for the Advancement of Science (AAAS), the American Civil Liberties Union (ACLU), the American Society of Civil Engineers (ASCE), the American Water Works Association (AWWA), the Boston Globe, the International Water Association (IWA), Oak Ridge Associated Universities (ORAU), the Obama Foundation, the Royal Society (UK), and Sense About Science.
 
 email: roy[dot]s[at]rutgers[dot]edu; office: 848-932-5780.
 
-Affiliations:
-Environmental Engineering; Rutgers Artificial Intelligence and Data Science (RAD) Collaboratory; South Asian Studies Program.
+Affiliations: Environmental Engineering Program; Rutgers Artificial Intelligence and Data Science (RAD) Collaboratory; South Asian Studies Program.
 
 [Principles](/principles/) | [Events](/events/) | [Press](/press/)
 
@@ -24,7 +23,7 @@ Environmental Engineering; Rutgers Artificial Intelligence and Data Science (RAD
 
 [World Health Organization](https://www.epa.gov/bosc/social-and-community-science-subcommittee) Guidelines for Drinking Water Quality 5th edition Guideline Development Group Expert (2026-present).
 
-[US Environmental Protection Agency](https://www.epa.gov/bosc/social-and-community-science-subcommittee) Board of Scientific Counsellors: Social and Community Science subcommittee (2022-present).
+[US Environmental Protection Agency](https://www.epa.gov/bosc/social-and-community-science-subcommittee) Board of Scientific Counsellors: Social and Community Science subcommittee (2022-2026).
 
 [NJ Department of Environmental Protection](https://dep.nj.gov/sab/appointed-members/) Science Advisory Board: Water Quality and Quantity Committee (2024-present).
 
@@ -84,4 +83,4 @@ American Institute of Chemical Engineers (2016): [Pursuing Science for the Publi
 
 ------
 
-Page created: 2026. Last Modified: April 18, 2026. 
+Last Modified: November 2026. 

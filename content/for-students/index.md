@@ -37,3 +37,8 @@ Software
 Lead Longform Articles
 
 [Works in Progress July 2025](https://www.worksinprogress.news/p/the-end-of-lead)
+
+General Science Books
+
+Four Thousand Weeks by Oliver Burkeman
+The Beginning of Infinity by David Deutsch

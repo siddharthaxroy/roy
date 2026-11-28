@@ -2,11 +2,32 @@
 # Fields: year, title, journal (required); url, doi, role, note (optional)
 
 - year: 2026
+  title: Impacts of a graduate-level ethics course on engineering students' priorities, ethical awareness, and views of the public
+  url: https://doi.org/10.1371/journal.pone.0353129
+  journal: PLOS One
+  role: Co-first author
+  doi: 10.1371/journal.pone.0353129
+
+- year: 2026
+  title: A Transdisciplinary Approach to Private Well Research
+  url: https://doi.org/10.1021/acs.est.6c03757
+  journal: Environmental Science and Technology
+  role: Co-author
+  doi: 10.1021/acs.est.6c03757
+
+- year: 2026
   title: Quantifying lead (Pb) leaching from galvanized handpump spouts, leaded brass taps, and stainless-steel alternatives using the NSF 61 test protocol
   url: https://doi.org/10.1371/journal.pwat.0000402
   journal: PLOS Water
   role: Senior Author, Corresponding
   doi: 10.1371/journal.pwat.0000402
+
+- year: 2026
+  title: Opinion / How to stop the flow of lead in new and existing drinking water systems
+  url: https://doi.org/10.1371/journal.pwat.0000497
+  journal: PLOS Water
+  role: Co-author
+  doi: 10.1371/journal.pwat.0000497
 
 - year: 2025
   title: Preventing lead (Pb) contamination in rural community water systems in LMICs through integrated screening, standards enforcement, and supply chain interventions

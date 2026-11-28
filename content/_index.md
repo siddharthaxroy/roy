@@ -41,4 +41,4 @@ The [Department of Environmental Sciences](https://envsci.rutgers.edu/) is the o
 
 ---
 
-*Image credits: Photos captured by the PI, his students, and staff photographers (Logan Wallace, Peter Means, and Erica Corder at Virginia Tech), or reused under Fair Use doctrine.*
+*Image credits: Photos captured by the PI, his students, and official photographers at , or reused under Fair Use doctrine.*
